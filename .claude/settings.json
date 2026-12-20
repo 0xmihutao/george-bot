@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python tools/gmail.py search *)",
+      "Bash(.venv/bin/python tools/gmail.py read *)",
+      "Bash(.venv/bin/python tools/gmail.py accounts)",
+      "Bash(.venv/bin/python tools/gcal.py list *)",
+      "Bash(.venv/bin/python tools/gdrive.py search *)",
+      "Bash(.venv/bin/python tools/next_move.py *)",
+      "Bash(.venv/bin/python tools/next_move.py)"
+    ]
+  }
+}

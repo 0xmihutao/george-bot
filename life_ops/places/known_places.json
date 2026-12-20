@@ -1,0 +1,6 @@
+{
+  "_comment": "Keys are address substrings matched against calendar event locations (case-insensitive). 'Home' must exist. Optional flags: home_before (route via Home first, e.g. to grab a cart), carry_home (go home to drop things off afterwards).",
+  "123 Example St": {"name": "Home", "lat": 37.7749, "lon": -122.4194},
+  "456 Gym Ave": {"name": "My Gym", "lat": 37.7700, "lon": -122.4100},
+  "450 10th St": {"name": "Costco", "lat": 37.7705, "lon": -122.4095, "home_before": true, "carry_home": true}
+}

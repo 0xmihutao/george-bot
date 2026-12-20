@@ -1,0 +1,37 @@
+# Sensitive documents: never commit these (see AGENTS.md)
+
+# Healthcare: keep only the log
+healthcare/*
+!healthcare/log.txt
+
+# Identity: keep only the log
+identity/*
+!identity/log.txt
+
+# Finance: transactions and tax documents
+finance/transactions/*
+!finance/transactions/.gitkeep
+finance/taxes/*
+!finance/taxes/.gitkeep
+
+# Equity documents (83(b), warrants, grants)
+finance/equity/*
+
+# life_ops: add rules for sensitive documents below as they are created
+life_ops/housing/*.pdf
+life_ops/gym_memberships/**/*.pdf
+life_ops/nutrition/macros_log.csv
+life_ops/fitness/*.csv
+
+# API credentials and tokens
+secrets/*
+
+# Python
+.venv/
+__pycache__/
+
+# OS junk
+.DS_Store
+life_ops/investments/**/*.pdf
+!secrets/.gitkeep
+life_ops/inbox/last_checked.txt
